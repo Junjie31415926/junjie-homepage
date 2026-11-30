@@ -42,7 +42,7 @@ body.photo-page{background:#fff}.photo-page .page{max-width:1000px;padding:38px 
 /* Separate academic background, teaching, and industry experience. */
 .experience-institution{font-size:14px;color:var(--muted);margin:0 0 22px}
 #teaching-experience .education-row{margin-bottom:20px}
-#teaching-experience .education-row:last-child,#internships .education-row:last-child{margin-bottom:0}
+#teaching-experience .education-row:last-child{margin-bottom:0}
 .rail-navigation a{padding-top:3px;padding-bottom:3px}
 
 .contact-profiles{display:flex;flex-wrap:wrap;gap:12px 24px;margin:0 0 18px;font-size:14px}
