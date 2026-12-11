@@ -112,6 +112,6 @@ body{font-family:var(--font-sans);font-size:var(--type-body);line-height:1.75}
 
 .honor-certificate {
   display: block;
-  width: min(100%, 22rem);
+  width: min(100%, 14rem);
   margin-top: 0.5rem;
 }
