@@ -109,3 +109,9 @@ body{font-family:var(--font-sans);font-size:var(--type-body);line-height:1.75}
 .scholar-content .intro .application,.photo-page .gallery-notice{font-size:var(--type-meta);line-height:1.75}
 .paper-figure figcaption,.photo-page .photo-credit,.photo-page .gallery-note,.page>footer{font-size:var(--type-note);line-height:1.5}
 @media(max-width:440px){.identity h1{font-size:30px}}
+
+.honor-certificate {
+  display: block;
+  width: min(100%, 22rem);
+  margin-top: 0.5rem;
+}
